@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Портфоліо креативного дизайнера">
+  <title>Портфоліо дизайнера</title>
+  <style>
+    :root{--bg:#f6f3ee;--ink:#191919;--muted:#77736d;--accent:#c7f36b;--line:#dedad2}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}
+    .wrap{width:min(1160px,90%);margin:auto}
+    header{padding:25px 0;border-bottom:1px solid var(--line)}
+    nav{display:flex;justify-content:space-between;align-items:center;gap:20px}
+    .logo{font-size:20px;font-weight:900;letter-spacing:-1px}
+    .logo span{background:var(--accent);padding:4px 8px;border-radius:50%}
+    .links{display:flex;gap:28px;font-size:13px;color:var(--muted)}
+    .links a:hover{color:var(--ink)}
+    .hero{padding:105px 0 85px;display:grid;grid-template-columns:1.2fr .8fr;gap:50px;align-items:center}
+    .eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+    h1{font-size:clamp(52px,8vw,100px);line-height:.92;letter-spacing:-7px;margin:22px 0}
+    h1 em{font-family:Georgia,serif;font-weight:400}
+    .intro{font-size:17px;line-height:1.7;color:var(--muted);max-width:490px}
+    .btn{display:inline-block;margin-top:24px;padding:15px 23px;background:var(--ink);color:white;border-radius:40px;font-size:13px;transition:.2s}
+    .btn:hover{background:#444;transform:translateY(-2px)}
+    .hero-art{min-height:390px;background:#d8d0c4;border-radius:48% 48% 18px 18px;position:relative;overflow:hidden;display:grid;place-items:center}
+    .shape{width:230px;height:290px;background:var(--accent);border-radius:48% 48% 12px 12px;transform:rotate(-9deg);box-shadow:25px 22px 0 #b3a99b}
+    .circle{position:absolute;width:110px;height:110px;border:2px solid var(--ink);border-radius:50%;right:12%;top:14%}
+    .art-note{position:absolute;bottom:25px;left:25px;font:italic 16px Georgia,serif}
+    section{padding:75px 0}
+    .section-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:32px;gap:20px}
+    h2{font-size:clamp(34px,5vw,54px);letter-spacing:-2px;margin:8px 0}
+    .section-head p{color:var(--muted);max-width:330px;line-height:1.6;font-size:14px}
+    .projects{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    .project{min-height:320px;border-radius:18px;overflow:hidden;position:relative;padding:25px;display:flex;align-items:end}
+    .project:nth-child(1){background:#d7e2d1}.project:nth-child(2){background:#e8cfc3}
+    .project:nth-child(3){background:#d8d2e5}.project:nth-child(4){background:#e8dfb9}
+    .mock{position:absolute;inset:30px 12% 75px;background:#f7f5ef;border-radius:8px;box-shadow:0 15px 35px #0002;display:grid;place-items:center;overflow:hidden}
+    .mock:before{content:"";position:absolute;width:65%;height:70%;border:2px solid #222;border-radius:50%;transform:rotate(-25deg)}
+    .mock:after{content:"";position:absolute;width:45%;height:45%;background:var(--accent);border-radius:50%;mix-blend-mode:multiply}
+    .project:nth-child(2) .mock:after{background:#e58e70;border-radius:4px;transform:rotate(25deg)}
+    .project:nth-child(3) .mock:after{background:#a99bd3;border-radius:0;transform:rotate(45deg)}
+    .project:nth-child(4) .mock:after{background:#d4a83e;border-radius:12px}
+    .project-info{position:relative;z-index:1;background:#ffffffd9;padding:12px 16px;border-radius:10px;backdrop-filter:blur(8px)}
+    .project-info strong{display:block;font-size:15px}.project-info small{color:var(--muted)}
+    .about{background:var(--ink);color:white;border-radius:24px;padding:55px;display:grid;grid-template-columns:1fr 1fr;gap:45px}
+    .about p{color:#c6c2bc;line-height:1.8}
+    .skills{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+    .skills span{border:1px solid #555;padding:10px 14px;border-radius:30px;font-size:12px}
+    .contact{padding-bottom:100px}
+    .contact-box{background:var(--accent);padding:55px;border-radius:24px;display:flex;justify-content:space-between;align-items:center;gap:25px}
+    .contact-box h2{max-width:600px}
+    .contact-box .btn{background:var(--ink);white-space:nowrap}
+    footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:12px;display:flex;justify-content:space-between}
+    @media(max-width:700px){.links{gap:13px;font-size:11px}.hero{grid-template-columns:1fr;padding:70px 0 50px;gap:35px}h1{letter-spacing:-4px}.hero-art{min-height:290px}.projects{grid-template-columns:1fr}.project{min-height:290px}.about{grid-template-columns:1fr;padding:32px}.contact-box{padding:32px;display:block}.section-head{display:block}footer{gap:15px;flex-wrap:wrap}}
+  </style>
+</head>
+<body>
+  <header><div class="wrap"><nav>
+    <a class="logo" href="#">design<span>✳</span>studio</a>
+    <div class="links"><a href="#work">Роботи</a><a href="#about">Про мене</a><a href="#contact">Контакти</a></div>
+  </nav></div></header>
+
+  <main>
+    <div class="wrap">
+      <section class="hero">
+        <div>
+          <div class="eyebrow">Креативний дизайнер · Портфоліо</div>
+          <h1>Ідеї, що<br>стають <em>дизайном.</em></h1>
+          <p class="intro">Створюю візуальні рішення, які привертають увагу, передають характер бренду та залишають враження.</p>
+          <a class="btn" href="#work">Переглянути роботи ↗</a>
+        </div>
+        <div class="hero-art"><div class="shape"></div><div class="circle"></div><div class="art-note">Творчість без меж — 2026</div></div>
+      </section>
+
+      <section id="work">
+        <div class="section-head"><div><div class="eyebrow">Вибрані проєкти</div><h2>Мої роботи</h2></div><p>Кожен проєкт — це поєднання ідеї, естетики та уваги до деталей.</p></div>
+        <div class="projects">
+          <article class="project"><div class="mock"></div><div class="project-info"><strong>01 / Айдентика бренду</strong><small>Брендинг · Візуальна система</small></div></article>
+          <article class="project"><div class="mock"></div><div class="project-info"><strong>02 / Дизайн упаковки</strong><small>Пакування · Артдирекшн</small></div></article>
+          <article class="project"><div class="mock"></div><div class="project-info"><strong>03 / Постерна серія</strong><small>Графічний дизайн · Типографіка</small></div></article>
+          <article class="project"><div class="mock"></div><div class="project-info"><strong>04 / Digital-концепт</strong><small>Вебдизайн · Креатив</small></div></article>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="about">
+          <div><div class="eyebrow">Трохи про мене</div><h2>Привіт! Я — дизайнер.</h2></div>
+          <div><p>Допомагаю ідеям знаходити власний візуальний голос. Люблю чисті композиції, сміливі деталі та дизайн, у якому є сенс.</p><p>Працюю над проєктами від першої ідеї до фінального результату та завжди відкрита до цікавих творчих співпраць.</p>
+            <div class="skills"><span>Графічний дизайн</span><span>Айдентика</span><span>Вебдизайн</span><span>Типографіка</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contact">
+        <div class="contact-box"><div><div class="eyebrow">Є ідея для проєкту?</div><h2>Давай створимо щось особливе.</h2></div><a class="btn" href="mailto:hello@example.com">Написати мені ↗</a></div>
+      </section>
+    </div>
+  </main>
+  <footer class="wrap"><span>© 2026 design studio</span><span>Створено з натхненням ✳</span></footer>
+</body>
+</html>
